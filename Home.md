@@ -4,4 +4,6 @@
 
 # Welcome to the notes-algorithms-and-programming-III wiki!
 
+Se pondrán las notas tomadas en clase
+
 
